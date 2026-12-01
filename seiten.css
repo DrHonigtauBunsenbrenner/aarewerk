@@ -1,0 +1,18 @@
+/* Zusatz für Pflege-Abos, Schnellpaket und Branchenseiten */
+.abo-head{padding-top:3rem;padding-bottom:1rem}
+.abo-head .lead{color:var(--muted);max-width:44rem}
+.abo-faq{max-width:46rem}
+.abo-faq details{border-bottom:1px solid #dcdcd4;padding:.9rem 0}
+.abo-faq summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.abo-faq details p{margin:.6rem 0 0}
+.abo-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.95rem}
+.abo-table th,.abo-table td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid #dcdcd4;vertical-align:top}
+.abo-table th{color:var(--ink);font-weight:600}
+.abo-table td:not(:first-child),.abo-table th:not(:first-child){text-align:right;white-space:nowrap}
+.abo-scroll{overflow-x:auto}
+.lp-intro{max-width:46rem}
+.lp-list{margin:.6rem 0 0;padding-left:1.2rem}
+.lp-list li{margin:.35rem 0}
+.honest{border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;margin-top:1.6rem;color:var(--muted)}
+.abo-sub{margin-top:2.8rem}
+@media (max-width:600px){.abo-table{font-size:.86rem}.abo-table th,.abo-table td{padding:.5rem .35rem}.abo-table td:not(:first-child),.abo-table th:not(:first-child){white-space:normal}}
